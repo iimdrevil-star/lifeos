@@ -1,0 +1,7 @@
+{
+  "name": "LifeOS",
+  "description": "A calm, AI-powered Personal Operating System designed to help you manage goals, habits, and time with less friction and better decisions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
